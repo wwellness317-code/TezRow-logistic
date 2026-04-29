@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', sans-serif;
+    --font-urdu: 'Noto Nastaliq Urdu', serif;
+
+    --background: 240 6% 7%;
+    --foreground: 45 100% 96%;
+    --card: 240 5% 11%;
+    --card-foreground: 45 100% 96%;
+    --popover: 240 5% 11%;
+    --popover-foreground: 45 100% 96%;
+    --primary: 45 100% 51%;
+    --primary-foreground: 240 6% 7%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 45 20% 80%;
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 5% 55%;
+    --accent: 45 80% 45%;
+    --accent-foreground: 240 6% 7%;
+    --destructive: 45 70% 40%;
+    --destructive-foreground: 45 100% 96%;
+    --border: 240 4% 20%;
+    --input: 240 4% 20%;
+    --ring: 45 100% 51%;
+    --chart-1: 45 100% 51%;
+    --chart-2: 45 80% 45%;
+    --chart-3: 240 5% 40%;
+    --chart-4: 45 60% 60%;
+    --chart-5: 240 4% 30%;
+    --radius: 0.75rem;
+    --sidebar-background: 240 5% 9%;
+    --sidebar-foreground: 45 100% 96%;
+    --sidebar-primary: 45 100% 51%;
+    --sidebar-primary-foreground: 240 6% 7%;
+    --sidebar-accent: 240 4% 16%;
+    --sidebar-accent-foreground: 45 100% 96%;
+    --sidebar-border: 240 4% 20%;
+    --sidebar-ring: 45 100% 51%;
+  }
+
+  .dark {
+    --background: 240 6% 7%;
+    --foreground: 45 100% 96%;
+    --card: 240 5% 11%;
+    --card-foreground: 45 100% 96%;
+    --popover: 240 5% 11%;
+    --popover-foreground: 45 100% 96%;
+    --primary: 45 100% 51%;
+    --primary-foreground: 240 6% 7%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 45 20% 80%;
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 5% 55%;
+    --accent: 45 80% 45%;
+    --accent-foreground: 240 6% 7%;
+    --destructive: 45 70% 40%;
+    --destructive-foreground: 45 100% 96%;
+    --border: 240 4% 20%;
+    --input: 240 4% 20%;
+    --ring: 45 100% 51%;
+    --chart-1: 45 100% 51%;
+    --chart-2: 45 80% 45%;
+    --chart-3: 240 5% 40%;
+    --chart-4: 45 60% 60%;
+    --chart-5: 240 4% 30%;
+    --sidebar-background: 240 5% 9%;
+    --sidebar-foreground: 45 100% 96%;
+    --sidebar-primary: 45 100% 51%;
+    --sidebar-primary-foreground: 240 6% 7%;
+    --sidebar-accent: 240 4% 16%;
+    --sidebar-accent-foreground: 45 100% 96%;
+    --sidebar-border: 240 4% 20%;
+    --sidebar-ring: 45 100% 51%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
